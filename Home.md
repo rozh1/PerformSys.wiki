@@ -15,3 +15,4 @@
 * [router](config/router.md)
 * [balancer](config/balancer.md)
 * [client](config/client.md)
+* [модуль журналирования](config/log.md)
