@@ -11,8 +11,8 @@
 
 Информация по конкурированию модулей:
 
-* [server](config/server.md)
-* [router](config/router.md)
-* [balancer](config/balancer.md)
-* [client](config/client.md)
-* [модуль журналирования](config/log.md)
+* [server](config_server.md)
+* [router](config_router.md)
+* [balancer](config_balancer.md)
+* [client](config_client.md)
+* [модуль журналирования](config_log.md)
